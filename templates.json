@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "note": "选项模板：一个模板 = 一次套用的整页题目。id 是套用时敲的名字；questions 里的条目直接变成 options_question 的 questions。options 里 label 带「（推荐）」会被排到第一项。改完不用重启，下次 apply 读的就是新文件。",
+  "templates": {
+    "game": {
+      "label": "游戏开发",
+      "note": "一个游戏从零开始要定的五件事，一次全摆出来。体量放最后，它决定前面几项能铺多大。",
+      "questions": [
+        {
+          "title": "游戏类型",
+          "multi": false,
+          "options": [
+            { "label": "卡牌肉鸽（推荐）", "description": "一副牌、每局不同、死了重来；最省美术，靠组合深度撑时长。" },
+            { "label": "塔防", "description": "地图固定、波次递进；比重在数值曲线与放置位置。" },
+            { "label": "模拟经营", "description": "长线养成、资源循环；需要更厚的系统与界面。" },
+            { "label": "放置挂机", "description": "低操作、离线收益；最容易做完，也最容易被厌倦。" },
+            { "label": "解谜", "description": "关卡即内容，一关一设计；做十关就是一个完整的小游戏。" },
+            { "label": "平台动作", "description": "手感第一，物理与镜头调试占大头。" },
+            { "label": "文字冒险", "description": "全靠文本与分支；代码量小，写作量大。" },
+            { "label": "沙盒", "description": "系统互相作用，自由度换复杂度；最容易做不完。" }
+          ]
+        },
+        {
+          "title": "参考",
+          "multi": true,
+          "options": [
+            { "label": "杀戮尖塔", "description": "卡牌肉鸽的标杆：地图分支 + 卡组构筑 + 遗物。" },
+            { "label": "月圆之夜", "description": "轻量卡牌肉鸽，单局短、上手快，适合小体量。" },
+            { "label": "暗黑地牢", "description": "压力与资源管理，氛围重于节奏。" },
+            { "label": "星露谷物语", "description": "模拟经营的节奏与正反馈设计。" },
+            { "label": "蔚蓝", "description": "平台动作的手感与关卡教学法。" },
+            { "label": "无主之地", "description": "数值膨胀与掉落快感的极端样本。" }
+          ]
+        },
+        {
+          "title": "画风",
+          "multi": false,
+          "options": [
+            { "label": "像素（推荐）", "description": "成本最低、辨识度高，一个人也能出整套素材。" },
+            { "label": "手绘扁平", "description": "亲和、好改；需要稳定的笔触与配色。" },
+            { "label": "赛璐璐动漫", "description": "角色表现力强，立绘成本高。" },
+            { "label": "低多边形 3D", "description": "能转视角，建模与光照要多花时间。" },
+            { "label": "水墨/国风", "description": "氛围独特，但素材复用率低。" },
+            { "label": "极简几何", "description": "几乎零美术，把注意力全压在机制上。" }
+          ]
+        },
+        {
+          "title": "背景设定",
+          "multi": false,
+          "options": [
+            { "label": "修真仙侠", "description": "境界、法宝、渡劫——现成的成长阶梯。" },
+            { "label": "赛博/科幻", "description": "改造、义体、数据；解释系统机制最自然。" },
+            { "label": "废土", "description": "稀缺与掠夺，天然适合资源管理。" },
+            { "label": "民国/近现代", "description": "人情与规则的张力，叙事空间大。" },
+            { "label": "深海/异星", "description": "孤独感与未知，适合氛围向。" },
+            { "label": "校园/日常", "description": "低成本、易共鸣，适合轻量作品。" }
+          ]
+        },
+        {
+          "title": "游戏流程",
+          "multi": false,
+          "options": [
+            { "label": "单局 20–30 分钟（推荐）", "description": "肉鸽的标准节奏，一晚上能玩两三局。" },
+            { "label": "单局 1 小时以上", "description": "内容要厚，中途要能存档。" },
+            { "label": "长线养成（按天回访）", "description": "要设计每日收益与流失点。" },
+            { "label": "无限模式（活着就是目标）", "description": "难度曲线要一直往上，数值必须能自我循环。" }
+          ]
+        },
+        {
+          "title": "体量",
+          "multi": false,
+          "options": [
+            { "label": "一个周末能玩到（推荐）", "description": "3–5 个系统、20 张卡、一条主线。" },
+            { "label": "本科毕业设计级", "description": "8–12 个系统、完整美术、可答辩。" },
+            { "label": "能上架卖的小品", "description": "要打磨手感、教程、存档与多分辨率。" },
+            { "label": "先说玩法，体量最后定", "description": "先做垂直切片，跑通了再谈铺多大。" }
+          ]
+        }
+      ]
+    },
+    "feature": {
+      "label": "新功能/产品",
+      "note": "一个功能落地前要定的四件事。谁用放第一，因为它决定后面全部。",
+      "questions": [
+        {
+          "title": "谁用、解决什么",
+          "multi": false,
+          "options": [
+            { "label": "只有我自己用（推荐）", "description": "不用管边界与文档，能跑就行。" },
+            { "label": "团队几个人用", "description": "要约定输入格式与出错提示。" },
+            { "label": "对外发布给陌生人", "description": "要考虑安装、权限、升级与卸载。" }
+          ]
+        },
+        {
+          "title": "核心机制",
+          "multi": false,
+          "options": [
+            { "label": "复用现有能力拼装（推荐）", "description": "最省，风险在拼接处。" },
+            { "label": "新写一个独立模块", "description": "干净，但要自己兜异常与测试。" },
+            { "label": "接入第三方服务", "description": "快，但要处理额度、网络与账号。" }
+          ]
+        },
+        {
+          "title": "交互形态",
+          "multi": false,
+          "options": [
+            { "label": "命令行 / 脚本", "description": "最快，适合自己用。" },
+            { "label": "设置页里的开关或按钮", "description": "要在宿主插件体系里加 UI。" },
+            { "label": "独立窗口 / 网页", "description": "自由度最高，维护成本也最高。" }
+          ]
+        },
+        {
+          "title": "边界与非目标",
+          "multi": true,
+          "options": [
+            { "label": "不做权限与多用户", "description": "先按单用户假设写。" },
+            { "label": "不做自动升级", "description": "手动替换文件即可。" },
+            { "label": "不做跨平台", "description": "只保证本机这一套环境。" },
+            { "label": "先不考虑性能", "description": "先跑通，慢了再优化。" }
+          ]
+        }
+      ]
+    },
+    "plugin": {
+      "label": "DSH 插件开发",
+      "note": "改这个宿主里的插件，先定改动落在哪一层。",
+      "questions": [
+        {
+          "title": "改哪一半",
+          "multi": false,
+          "options": [
+            { "label": "Host 半边（index.js）", "description": "命令、状态、注入提示词、工具闸门。" },
+            { "label": "Client 半边（client.js）", "description": "界面、按钮、设置页。" },
+            { "label": "两边都要", "description": "通常是一条命令配一个按钮。" },
+            { "label": "只写文档/规范", "description": "不动代码，只把用法讲清。" }
+          ]
+        },
+        {
+          "title": "改动强度",
+          "multi": false,
+          "options": [
+            { "label": "加一个命令（推荐）", "description": "最小可用，先验证思路对不对。" },
+            { "label": "加一段注入的提示词", "description": "影响的是 agent 的行为，不碰 UI。" },
+            { "label": "改数据结构", "description": "要迁就存量文件，得写兼容。" },
+            { "label": "重构", "description": "只在现有结构真的挡路时做。" }
+          ]
+        },
+        {
+          "title": "怎么验",
+          "multi": false,
+          "options": [
+            { "label": "node --check + 手敲命令（推荐）", "description": "够用，快。" },
+            { "label": "写一个自检脚本", "description": "改动多、要反复跑时值得。" },
+            { "label": "重启宿主肉眼点一遍", "description": "涉及 UI 时必须。" }
+          ]
+        }
+      ]
+    },
+    "debug": {
+      "label": "通道/链路排查",
+      "note": "消息不通、命令没反应时，先定断在哪一层，别一上来就重启。",
+      "questions": [
+        {
+          "title": "先查哪一层",
+          "multi": false,
+          "options": [
+            { "label": "收信层（日志有没有消息进来）（推荐）", "description": "日志零字节 / 只有心跳 = 根本没收到。" },
+            { "label": "服务层（端口、进程、连接状态）", "description": "端口开着也可能是别人；看 PID 和日志时间。" },
+            { "label": "会话层（消息有没有人接）", "description": "收到了但没回合，是绑定或唤醒的问题。" },
+            { "label": "发送层（发出去没落地）", "description": "看回执 ID 与历史里有没有这条。" }
+          ]
+        },
+        {
+          "title": "手上有什么证据",
+          "multi": true,
+          "options": [
+            { "label": "日志文件", "description": "最硬，先看有没有内容、时间戳对不对。" },
+            { "label": "进程与端口", "description": "netstat / Get-Process，确认谁在跑。" },
+            { "label": "状态接口回执", "description": "connected、sent、blocked 这类字段。" },
+            { "label": "什么都还没有", "description": "那就先补一条能看的日志，再复现。" }
+          ]
+        },
+        {
+          "title": "允许的修法",
+          "multi": false,
+          "options": [
+            { "label": "只读排查，先别动（推荐）", "description": "看清再说，避免越修越乱。" },
+            { "label": "重启当前可疑进程", "description": "便宜、可逆，但会丢当时的状态。" },
+            { "label": "改代码并重启宿主", "description": "要人点头，且会打断他手上的事。" }
+          ]
+        }
+      ]
+    },
+    "content": {
+      "label": "写作/讲稿",
+      "note": "写之前定读者与长度，这两项定了，剩下的都好办。",
+      "questions": [
+        {
+          "title": "给谁看",
+          "multi": false,
+          "options": [
+            { "label": "同行/懂的人（推荐）", "description": "可以直接用术语，省一半篇幅。" },
+            { "label": "完全外行", "description": "每个概念都要落地成生活里的东西。" },
+            { "label": "评委/甲方", "description": "要结论先行，证据收在后面。" }
+          ]
+        },
+        {
+          "title": "长度",
+          "multi": false,
+          "options": [
+            { "label": "几百字（一屏内）", "description": "只留判断和一条证据。" },
+            { "label": "两千字左右", "description": "能讲清一个机制加一个例子。" },
+            { "label": "五千字以上", "description": "要分节、要有目录。" }
+          ]
+        },
+        {
+          "title": "语气",
+          "multi": false,
+          "options": [
+            { "label": "平实、说人话（推荐）", "description": "不端、不演，判断句为主。" },
+            { "label": "正式书面", "description": "用于申报、公文。" },
+            { "label": "带点玩笑", "description": "用于群聊、随笔。" }
+          ]
+        }
+      ]
+    }
+  }
+}

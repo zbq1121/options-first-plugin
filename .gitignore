@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# 本插件运行时产生的个人数据，不要提交（templates.json 是随仓库带的默认模板，保留跟踪）
+sessions/
+history.json
+stats.json
+state.json
+
+# 本地备份 / 临时文件 / 日志
+*.bak
+*.bak.*
+*.bak-*
+*.tmp
+*.log
+*.corrupt-*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,37 @@
+{
+  "name": "@local/options-first",
+  "version": "1.2.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "guards.js",
+    "cordis.patch.yml",
+    "templates.json",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "description": "方向选项模式：给 DSH 用的问题式追问与意图导航插件。开启后智能体先用方向选项问清方向再动手，支持 brief、授权版本、历史沿用与选项模板。",
+  "license": "MIT"
+}

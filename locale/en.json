@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Options-First Mode",
+    "description": "A composer toggle: when ON, the agent first presents several direction options (multi-select, supplementable) before acting on every request."
+  }
+}
